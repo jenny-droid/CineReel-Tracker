@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CORS Test</title>
+</head>
+<body>
+    <h1>CORS Test</h1>
+    <div id="result"></div>
+    <script>
+        async function testAPI() {
+            const result = document.getElementById('result');
+            try {
+                result.innerHTML = 'Testing API...';
+                const res = await fetch('https://reel-show-tracker.onrender.com/api/shows/history');
+                const data = await res.json();
+                result.innerHTML = '<pre style="color:green">✅ Success! Data: ' + JSON.stringify(data, null, 2) + '</pre>';
+            } catch (error) {
+                result.innerHTML = '<pre style="color:red">❌ Error: ' + error.message + '</pre>';
+            }
+        }
+        testAPI();
+    </script>
+</body>
+</html>
