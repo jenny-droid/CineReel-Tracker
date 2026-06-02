@@ -276,5 +276,5 @@ This project is licensed under the ISC License.
 ---
 
 <p align="center">
-  Built with ❤️ by <a href="https://github.com/Utkarsh6358">Utkarsh</a>
+  Built with ❤️ by <a href="https://github.com/Utkarsh6358">Shruti</a>
 </p>
